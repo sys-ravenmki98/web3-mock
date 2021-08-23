@@ -19,6 +19,6 @@ export default (mock) => {
     }
     increaseBlock()
   } else {
-    raise('Web3Mock: Given mock is not a confirmed transaction: ' + JSON.stringify(mock))
+    raise('Web3Mock: Given mock is not a sent transaction: ' + JSON.stringify(mock))
   }
 }
