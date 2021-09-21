@@ -5,6 +5,7 @@ let resetEvents = () => {
 }
 
 let triggerEvent = (eventName, value) => {
+  if(events[eventName] == undefined) { return }
   events[eventName].forEach(function (callback) {
     callback(value)
   })
